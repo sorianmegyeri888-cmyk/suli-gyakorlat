@@ -5,3 +5,6 @@ csoki
 macskakaja
 kutyakaja
 XBOX
+bab
+szója
+tök
