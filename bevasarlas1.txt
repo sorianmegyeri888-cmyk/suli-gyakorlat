@@ -13,4 +13,6 @@ vitamin
 lapát
 elemiszerek
 ruhak
+mérőszallag
+
 
