@@ -13,3 +13,14 @@ XBOX
 sargadinnye
 ringló
 vitamin
+lapát
+elemiszerek
+ruhak
+mérőszallag
+csípőfógó
+harapófógó
+sampon
+olaj
+hidratalokrem
+
+
