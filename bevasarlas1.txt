@@ -16,4 +16,8 @@ ruhak
 mérőszallag
 csípőfógó
 harapófógó
+sampon
+olaj
+hidratalokrem
+
 
