@@ -15,4 +15,5 @@ elemiszerek
 ruhak
 mérőszallag
 csípőfógó
+harapófógó
 
